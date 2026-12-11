@@ -1,2 +1,2 @@
-message = "Hello everyone"
+message = "Good morning everyone"
 print(message)
