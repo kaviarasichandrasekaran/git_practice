@@ -1,2 +1,2 @@
-message = "Hello everyone"
+message = "welcome to git"
 print(message)
